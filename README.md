@@ -1,7 +1,5 @@
 # SCRM · reproducibility materials
 
-Final analysis for the 1219 revision of *A Response-Level Factor Model for Bivariate Combinatorial Responses in Multiple-Answer Multiple-Choice Items*.
-
 ## Read this first
 
 This release contains the final simulations, calibration coefficients, model-level diagnostics, aggregated results and analysis code. It excludes response matrices (including synthetic draws), question texts, keys, individual estimates, linked examinee data, posterior draws and server archives. Replication numbers in simulation tables identify simulated experiments. They do not identify people.
