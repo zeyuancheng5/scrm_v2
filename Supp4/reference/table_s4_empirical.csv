@@ -1,0 +1,9 @@
+Unit,Model,$-2$LL,Gain,$\hat\rho$,Neg. $\Delta\lambda$,Neg. $\Delta\zeta$,$r_{\hat\phi}$,$r_{\hat\theta}$
+Unit 1,Monotone,33715.901,0.000,.318,0,0,1.000,1.000
+& Boundary steps,33698.823,17.078,.321,0,10,1.000,.994
+& Flagged items,33698.823,17.078,.321,0,10,1.000,.994
+& Fully relaxed,33698.107,17.794,.324,1,10,1.000,.994
+Unit 2,Monotone,20758.957,0.000,.389,0,0,1.000,1.000
+& Boundary steps,20716.908,42.049,.407,0,4,.999,.994
+& Flagged items,20716.908,42.049,.407,0,4,.999,.994
+& Fully relaxed,20716.908,42.049,.407,0,4,.999,.994

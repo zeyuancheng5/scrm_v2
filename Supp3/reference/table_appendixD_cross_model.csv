@@ -1,0 +1,13 @@
+&,\multicolumn{2}{c}{Test Unit 1},\multicolumn{2}{c}{Test Unit 2}
+Model,Estimate,$\hat\phi$,$\hat\theta$,$\hat\phi$,$\hat\theta$
+SCRM-h,$\hat\phi$,.88,.02,.69,$-.26$
+& $\hat\theta$,.27,.86,.50,.96
+h-w Tree,$\hat\theta_h$,.86,.74,.70,.92
+& $\hat\theta_w$,.67,$-.23$,$-.10$,$-.89$
+1D-NRM,$\hat\theta$,.87,.76,.62,.92
+DI-2PL,$\hat\theta$,.34,.77,.38,.94
+TF-GPCM,$\hat\theta$,.53,.91,.40,.96
+Bo,$\hat\theta$,.75,.83,.56,.90
+MRM,$\hat\theta$,.83,.73,.60,.89
+MRM-LD,$\hat\theta$,.87,.64,.80,.83
+& $\bar\gamma$,$-.09$,.70,$-.12$,.70

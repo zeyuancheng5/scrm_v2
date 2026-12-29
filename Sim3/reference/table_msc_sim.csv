@@ -1,0 +1,6 @@
+& \multicolumn{4}{c}{Unit 1},\multicolumn{4}{c}{Unit 2}
+Generator,$-2\mathrm{LL}$,AIC,BIC,CAIC,$-2\mathrm{LL}$,AIC,BIC,CAIC
+SCRM,100,100,79,47,100,100,88,60
+SCRM-h,100,100,100,100,100,100,70,37
+SCRM-Linear,0,100,100,100,0,100,100,100
+1D-NRM,100,100,95,77,100,100,100,100

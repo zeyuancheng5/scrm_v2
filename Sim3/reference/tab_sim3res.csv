@@ -1,0 +1,11 @@
+Generator,Unit,SCRM,SCRM-h,SCRM-Linear,1D-NRM,2D-NRM
+&,\multicolumn{5}{c}{$\operatorname{MAE}\times 10^3$}
+SCRM,1,.46,.85,6.59,.61,.62
+& 2,.27,.84,1.11,.30,.26
+2D-NRM,1,.97,1.06,7.63,1.06,.83
+& 2,.65,.40,1.19,.27,.33
+&,\multicolumn{5}{c}{$\operatorname{SRMSR}_{\mathrm{joint}}$}
+SCRM,1,.026,.032,.054,.038,.024
+& 2,.027,.041,.037,.062,.025
+2D-NRM,1,.032,.038,.059,.036,.025
+& 2,.038,.054,.044,.058,.027

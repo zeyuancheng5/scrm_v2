@@ -1,0 +1,11 @@
+# Sim2 rerun — Python dependencies only.  No R, no C compiler needed.
+
+numpy==2.2.4
+scipy==1.15.2
+pandas>=2.2,<3
+
+# Pinned because the vendored estimators were developed against numba 0.61
+# (only the tree/IRTree modules import it; Sim2 does not use those, but the
+# import chain still touches them via `estimators.scrm_r.__init__`).
+numba==0.61.2
+llvmlite==0.44.0

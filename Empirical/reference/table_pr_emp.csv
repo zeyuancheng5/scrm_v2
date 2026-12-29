@@ -1,0 +1,12 @@
+& \multicolumn{4}{c}{Unit 1},\multicolumn{4}{c}{Unit 2}
+& \multicolumn{2}{c}{Pearson},\multicolumn{2}{c}{Partial},\multicolumn{2}{c}{Pearson},\multicolumn{2}{c}{Partial}
+Estimate,$\hat\phi$,$\hat\theta$,$\hat\phi\mid\hat\theta$,$\hat\theta\mid\hat\phi$,$\hat\phi$,$\hat\theta$,$\hat\phi\mid\hat\theta$,$\hat\theta\mid\hat\phi$
+SCRM-h $\hat\phi$,$.883$,$.024$,$.964$,$-.824$,$.693$,$-.263$,$.964$,$-.935$
+SCRM-h $\hat\theta$,$.273$,$.862$,$-.202$,$.857$,$.504$,$.958$,$.196$,$.946$
+SCRM-Linear $\hat\phi$,$.904$,$.371$,$.888$,$-.030$,$.951$,$.400$,$.944$,$-.191$
+SCRM-Linear $\hat\theta$,$.536$,$.945$,$.458$,$.939$,$.515$,$.975$,$.266$,$.969$
+2D-NRM $\hat\vartheta_1$,$.895$,$.689$,$.918$,$.767$,$.473$,$-.087$,$.586$,$-.401$
+2D-NRM $\hat\vartheta_2$,$.000$,$.521$,$-.285$,$.575$,$.748$,$.898$,$.830$,$.929$
+1D-NRM,$.871$,$.759$,$.932$,$.877$,$.620$,$.916$,$.523$,$.901$
+DI-2PL,$.337$,$.770$,$.018$,$.735$,$.379$,$.942$,$-.232$,$.936$
+TF-GPCM,$.526$,$.912$,$.377$,$.895$,$.398$,$.958$,$-.226$,$.953$

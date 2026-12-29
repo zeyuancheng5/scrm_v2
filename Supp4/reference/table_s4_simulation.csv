@@ -1,0 +1,4 @@
+\makecell[l]{Generating\\condition},Converged,RMSE($\lambda$),RMSE($\zeta$),\makecell{Zero\\$\Delta\lambda$},\makecell{Zero\\$\Delta\zeta$},"$r(\hat\phi,\phi)$","$r(\hat\theta,\theta)$"
+Monotone,100,.131,.147,.22,.42,.943,.960
+Local $s$ reversal,100,.370,.155,19.99,.28,.937,.957
+Local $r$ reversal,100,.130,.350,.13,19.80,.931,.956

@@ -1,0 +1,5 @@
+Unit,Model,$q$,$-2$LL,AIC,BIC,CAIC
+Unit 1,Bo,112,48968,49192,49732,49844
+& MRM,112,\textbf{48479},\textbf{48703},\textbf{49243},\textbf{49355}
+Unit 2,Bo,80,28394,28554,28939,29019
+& MRM,80,\textbf{28344},\textbf{28504},\textbf{28890},\textbf{28970}

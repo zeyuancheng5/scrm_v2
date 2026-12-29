@@ -1,0 +1,5 @@
+Unit,Model,LOO,WAIC,Max. PSRF
+Unit 1,MRM,48009,47989,1.007
+& MRM-LD,\textbf{47219},\textbf{46813},1.069
+Unit 2,MRM,28243,28148,1.009
+& MRM-LD,\textbf{26352},\textbf{25956},1.048

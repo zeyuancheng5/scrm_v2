@@ -1,0 +1,9 @@
+Test unit,Projection,Variance,$Q_1$,$Q_2$,$Q_3$,$Q_4$,$Q_5$
+1,$\hat\phi$-$\bar s$,Empirical,.347,.010,.007,.009,.024
+& ,Model implied,.383,.031,.030,.029,.032
+& $\hat\theta$-$\bar r$,Empirical,.100,.021,.021,.017,.018
+& ,Model implied,.118,.070,.060,.053,.048
+2,$\hat\phi$-$\bar s$,Empirical,.173,.021,.012,.011,.042
+& ,Model implied,.200,.034,.032,.032,.037
+& $\hat\theta$-$\bar r$,Empirical,.160,.048,.023,.011,.012
+& ,Model implied,.192,.087,.060,.046,.036

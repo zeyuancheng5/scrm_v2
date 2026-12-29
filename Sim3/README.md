@@ -1,0 +1,3 @@
+# Sim3
+
+Sim3_EQ141_fast/truth.json stores ten final generating specifications. Model codes 0 through 4 indicate SCRM, SCRM-h, SCRM-Linear, 1D-NRM and unrestricted 2D-NRM. The two units have 14 and 10 items. For optional regeneration, enter Sim3_EQ141_fast and run python generate.py, python hash.py, python run.py check 1, then python run.py run 4. The consolidated runner uses EQ141 including for the 1D model, with a cap of 3000 for the 2D-NRM and 1000 otherwise. The original analysis used continuation for slow fits. The final records are in results/fits.csv. replay.py calls tables.py to recalculate winners and absolute fit, checking both against the released summaries. The eligible denominator depends on convergence of all models in each candidate set.

@@ -1,0 +1,3 @@
+# Supp3
+
+interactions/ contains count-state analyses. option_models/ contains exact option models, the tree model and Stan sources. Compare fit within a common response space only. Headerless files count_fit, partial_two, partial_uni and cross_model follow the order of the corresponding rows in reference/ and the construction in interactions/report.py. The MRM coefficient decomposition uses half the sum and half the difference of the two subcategory mean slopes. Only aggregate fit, association and item statistics are distributed. Refitting requires confidential option responses and scoring metadata.

@@ -1,0 +1,15 @@
+Unit,Model,$q$,$-2$LL,AIC,BIC,CAIC
+Unit 1,Additive SCRM,189,33716,34094,35005,35194
+& Common interaction,190,33713,34093,35009,35199
+& Item interactions,203,33698,34104,35083,35286
+& $r$-by-$s$ modulation,231,\textbf{33568},\textbf{34030},35144,35375
+& SCRM-h,169,33734,34072,\textbf{34887},\textbf{35056}
+& 1D-NRM,180,33945,34305,35172,35352
+& h-w Tree,113,36646,36872,37416,37529
+Unit 2,Additive SCRM,136,20759,21031,\textbf{21687},\textbf{21823}
+& Common interaction,137,20759,21033,21693,21830
+& Item interactions,146,20723,21015,21718,21864
+& $r$-by-$s$ modulation,166,\textbf{20588},\textbf{20920},21720,21886
+& SCRM-h,121,20882,21124,21707,21828
+& 1D-NRM,130,20984,21244,21871,22001
+& h-w Tree,81,21788,21950,22340,22421

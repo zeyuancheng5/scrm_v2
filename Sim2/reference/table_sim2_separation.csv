@@ -1,0 +1,8 @@
+Model,"$|r(\hat\phi,\phi)|$","$|r(\hat\phi,\theta)|$","$|r(\hat\theta,\theta)|$","$|r(\hat\theta,\phi)|$"
+SCRM       ,.902,.040,.931,.035
+SCRM-Linear,.900,.040,.930,.037
+SCRM-h     ,.716,.481,.918,.125
+2D-NRM     ,.797,.381,.832,.361
+\quad Varimax (Kaiser),.865,.175,.898,.185
+\quad Varimax (unnormalized),.883,.103,.917,.112
+\quad Procrustes,.897,.034,.929,.033

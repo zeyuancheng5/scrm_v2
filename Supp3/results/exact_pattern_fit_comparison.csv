@@ -1,0 +1,19 @@
+unit,model,estimation,exact_pattern_assumption,q,minus2LL,AIC,BIC,CAIC,converged
+Unit1,SCRM-h,MML-EM,"uniform combinations within each (h,w) state",169,47732.57258874636,48070.57258874636,48885.33975155771,49054.33975155771,True
+Unit1,additive SCRM,MML-EM,"uniform combinations within each (h,w) state",189,47755.81719989199,48133.81719989199,49045.006512148466,49234.006512148466,True
+Unit1,common bilinear interaction,MML-EM,"uniform combinations within each (h,w) state",190,47755.817010946696,48135.817010946696,49051.827430675425,49241.827430675425,True
+Unit1,item-specific bilinear interaction,MML-EM,"uniform combinations within each (h,w) state",203,47730.55472637704,48136.55472637704,49115.2395432451,49318.2395432451,True
+Unit1,r-channel modulation by s,MML-EM,"uniform combinations within each (h,w) state",231,47588.95892549222,48050.95892549222,49164.634751583464,49395.634751583464,True
+Unit1,NRM,MML-EM,"uniform combinations within each (h,w) state",180,47987.26333519957,48347.26333519957,49215.06268020573,49395.06268020573,True
+Unit1,MRM,MML-EM,direct exact-pattern model,112,48478.93043810782,48702.93043810782,49242.89447500054,49354.89447500054,True
+Unit1,Bo,MML-EM,direct exact-pattern model,112,48967.92111415642,49191.92111415642,49731.885151049144,49843.885151049144,True
+Unit1,h-w IRTree,MML-EM,"uniform combinations within each (h,w) state",113,50640.97982542561,50866.97982542561,51411.76496979059,51524.76496979059,True
+Unit2,additive SCRM,MML-EM,"uniform combinations within each (h,w) state",136,27294.65790022028,27566.65790022028,28222.32851644716,28358.32851644716,True
+Unit2,common bilinear interaction,MML-EM,"uniform combinations within each (h,w) state",137,27294.65807904421,27568.65807904421,28229.14980274334,28366.14980274334,True
+Unit2,SCRM-h,MML-EM,"uniform combinations within each (h,w) state",121,27417.07006986315,27659.07006986315,28242.424074006183,28363.424074006183,True
+Unit2,item-specific bilinear interaction,MML-EM,"uniform combinations within each (h,w) state",146,27255.486732007164,27547.486732007164,28251.36842295661,28397.36842295661,True
+Unit2,r-channel modulation by s,MML-EM,"uniform combinations within each (h,w) state",166,27125.848596614636,27457.848596614636,28258.15243700921,28424.15243700921,True
+Unit2,NRM,MML-EM,"uniform combinations within each (h,w) state",130,27542.987271378097,27802.987271378097,28429.73124277144,28559.73124277144,True
+Unit2,h-w IRTree,MML-EM,"uniform combinations within each (h,w) state",81,28322.78002581419,28484.78002581419,28875.28973106697,28956.28973106697,True
+Unit2,MRM,MML-EM,direct exact-pattern model,80,28343.883893526967,28503.883893526967,28889.572491307485,28969.572491307485,True
+Unit2,Bo,MML-EM,direct exact-pattern model,80,28393.76190172795,28553.76190172795,28939.450499508468,29019.450499508468,True

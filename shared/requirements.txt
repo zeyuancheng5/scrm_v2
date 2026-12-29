@@ -1,0 +1,10 @@
+numpy==2.2.4
+pandas>=2.2,<3
+openpyxl>=3.1,<4
+scipy==1.15.2
+matplotlib>=3.8,<4
+numba==0.61.2
+llvmlite==0.44.0
+
+# R side (not pip): see scripts/install_deps.sh --with-r
+#   install.packages("mirt", repos="https://mirrors.tuna.tsinghua.edu.cn/CRAN/")

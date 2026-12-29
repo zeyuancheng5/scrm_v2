@@ -1,0 +1,4 @@
+&,\multicolumn{4}{c}{Item means},\multicolumn{3}{c}{Between-item correlations},Across examinees
+Unit,Items,$M_s$,$SD_s$,$M_r$,$SD_r$,$r_{ss}$,$r_{rr}$,$r_{sr}$,$r_{\bar s\bar r}$
+1,14,2.77,0.40,1.26,0.87,.295,.114,.125,.493
+2,10,2.56,0.41,1.74,0.72,.240,.192,.101,.345
